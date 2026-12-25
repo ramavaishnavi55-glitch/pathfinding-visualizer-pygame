@@ -17,11 +17,7 @@ nodes visited, execution time, and the queue-versus-stack tradeoff.
 - Input is ignored while an animation is running, while window-close events
   remain responsive.
 
-## Screenshots
 
-Add a screenshot after running the project:
-
-![Pathfinding Visualizer screenshot](screenshots/pathfinding-visualizer.png)
 
 ## Install and run
 
